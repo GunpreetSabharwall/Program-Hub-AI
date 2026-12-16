@@ -41,6 +41,14 @@ Program Hub is a GitHub-native program governance framework that eliminates the 
 | 20 | Blocker resolver | On blocked label: posts 2-3 resolution suggestions + owner recommendation |
 | 21 | PM briefing | Monday: posts 5-sentence Slack briefing from dashboard + risks + changelog |
 
+### Program Hub Agent — Epics 1–7 (December 2026 – January 2027)
+
+An agent layer in [`agent/`](agent/README.md) that adds judgment and language to the pipeline. Code computes every fact; Claude only writes about them, and its output is checked before it is published.
+
+| Epic | Agent | Description | Status |
+|------|-------|-------------|--------|
+| 1 | PM Narrative Autopilot | Friday: drafts the changelog's PM narrative from the week's facts and opens a PR; the PM publishes it by commenting `/approve` | Live |
+
 ## How It Works
 
 Each initiative is described by a single `initiatives/<slug>/config.yml` file. Workflows read that config to know which GitHub repository to query, which labels map to pods and risk states, and what the sprint timeline looks like. All generated Markdown files carry an "auto-regenerated" notice at the top — program managers edit only the PM narrative placeholders, never the data rows. Adding a new initiative means running `scripts/onboard-initiative.py`, answering a handful of prompts, and merging the resulting PR.
@@ -67,7 +75,7 @@ python scripts/onboard-initiative.py
 | Secret | Used by | Purpose |
 |--------|---------|---------|
 | `OCTO_PAT` | All live workflows | Read issues, write project board fields, create labels |
-| `ANTHROPIC_API_KEY` | All AI features | Call Claude via Anthropic API |
+| `ANTHROPIC_API_KEY` | All AI features and agents | Call Claude via Anthropic API |
 | `SLACK_WEBHOOK_URL` | Feature 21 PM briefing | Post weekly Slack briefing |
 
 ## AI Features

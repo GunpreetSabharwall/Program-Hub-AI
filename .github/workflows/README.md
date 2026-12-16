@@ -9,3 +9,6 @@
 | Risk Aggregator | `risk-aggregator.yml` | Mon/Wed/Fri 07:00 UTC | Regenerates cross-initiative PROGRAM-RISKS.md |
 | Risk Flag | `risk-flag.yml` | On issue labeled `blocked`/`dependency` | Appends risk row, posts comment, flags project board item |
 | ADR Lint | `adr-lint.yml` | On PR touching config or pod README | Fails if architecture files changed without DECISION-LOG.md update |
+| PM Narrative Draft | `narrative-draft.yml` | After Program Changelog completes | Drafts the week's PM narrative (Epic 1) and opens a `pm-narrative` PR |
+| PM Narrative Approve | `narrative-approve.yml` | On `/approve` comment on a `pm-narrative` PR | Merges the narrative PR; owners, members and collaborators only |
+| Tests | `tests.yml` | On push to main and on PRs | Runs `pytest` on `tests/` |
