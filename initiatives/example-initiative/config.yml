@@ -13,6 +13,7 @@ labels:
   dependency: dependency
   adr: adr-required
 sync_cadence: weekly
+narrative_enabled: true   # Epic 1: let the agent draft this initiative's weekly PM narrative
 pods:
   - slug: pod1-example
     label: pod1-example
