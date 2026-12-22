@@ -5,6 +5,7 @@ Architectural decisions affecting this initiative. Each entry corresponds to an 
 | ADR | Title | Date | Status | Link |
 |-----|-------|------|--------|------|
 | ADR-001 | Adopt YAML config as single source of truth | 2026-06-18 | Accepted | — |
+| ADR-002 | Enable PM Narrative Autopilot through initiative configuration | 2026-12-16 | Proposed | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
 
 ---
 
@@ -27,3 +28,40 @@ Store all initiative metadata in `initiatives/<slug>/config.yml`. All scripts an
 - Adding a new initiative requires only a new config file and a run of `onboard-initiative.py`.
 - Changing sprint dates, pod structure, or label names is a single-file YAML edit.
 - Workflow matrices must be updated by `onboard-initiative.py` when a new initiative is added.
+
+---
+
+## ADR-002: Enable PM Narrative Autopilot through initiative configuration
+
+**Date:** 2026-12-16  
+**Status:** Proposed  
+**Deciders:** Pending approval  
+**Reference:** [Epic 1 — PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1)
+
+### Context
+
+Weekly program reporting requires PMs to translate delivery evidence into a stakeholder narrative. Epic 1 introduces automated drafting while preserving human accountability and the integrity of calculated delivery metrics.
+
+### Decision
+
+Enable PM Narrative Autopilot through an explicit initiative-level configuration flag.
+
+```yaml
+narrative_enabled: true
+```
+
+The implementation follows these principles.
+
+- **Code computes, models narrate.** Delivery metrics remain the responsibility of deterministic code.
+- **Explicit opt-in.** Only enabled initiatives participate in narrative generation.
+- **Human approval.** Generated narratives are submitted through pull requests for review and approval.
+- **Graceful degradation.** If model generation fails, the PM can complete the narrative manually.
+- **Workflow dependency.** Automatic drafting follows successful completion of the Program Changelog workflow.
+
+### Consequences
+
+- Initiative owners can enable or disable narrative generation through configuration.
+- Existing initiatives remain unaffected unless explicitly enabled.
+- Narrative changes retain a reviewable GitHub audit trail.
+- Automated drafting depends on successful upstream workflows and valid source repository configuration.
+- Manual reporting remains available when AI generation is unavailable.
