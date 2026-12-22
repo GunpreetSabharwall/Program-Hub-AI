@@ -7,6 +7,7 @@ Architectural decisions affecting this initiative. Each entry corresponds to an 
 | ADR-001 | Adopt YAML config as single source of truth | 2026-06-18 | Accepted | — |
 | ADR-002 | Enable PM Narrative Autopilot through initiative configuration | 2026-12-16 | Proposed | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
 | ADR-003 | Use Security Automation as the pilot source | 2026-12-22 | Accepted | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
+| ADR-004 | Allow report workflows to publish generated files | 2026-12-22 | Accepted | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
 
 ---
 
@@ -87,3 +88,22 @@ Use the public `GunpreetSabharwall/initiative-security-automation` repository fo
 - Retain `example-initiative` temporarily so the existing workflow matrices and report paths continue to resolve.
 - Migrate the directory and matrix entries together before adding Security Automation under its permanent slug to avoid duplicate reporting.
 - Verify the five workflows separately. Passing PR checks alone does not establish that scheduled reporting works.
+
+---
+
+## ADR-004: Allow report workflows to publish generated files
+
+**Date:** 2026-12-22  
+**Status:** Accepted
+
+### Context
+
+All five reporting jobs generated files for Security Automation, but GitHub rejected their pushes with HTTP 403 because the workflow token had read-only access to repository contents.
+
+### Decision
+
+Grant `contents: write` to Initiative Sync, Standup Update, Risk Aggregator, Program Dashboard and Program Changelog. Keep repository defaults and narrative approval permissions unchanged.
+
+### Consequences
+
+Each of these workflows can push commits to the checked-out branch, subject to branch rules. The permission covers repository contents beyond the generated files. Review changes to the scripts and dependencies these workflows run.
