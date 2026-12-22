@@ -1,20 +1,23 @@
-name: Example Initiative
+name: Security Automation
 slug: example-initiative
-source_repo: octocat/example-app
-source_repo_url: https://github.com/octocat/example-app
-owner: "@example-owner"
+source_repo: GunpreetSabharwall/initiative-security-automation
+source_repo_url: https://github.com/GunpreetSabharwall/initiative-security-automation
+owner: "@GunpreetSabharwall"
 status: active
-week_start: 2026-06-18
-duration_weeks: 8
-showcase_date: 2026-08-13
+week_start: 2026-10-05
+duration_weeks: 14
+showcase_date: 2027-01-11
 github_project_id: ""
 labels:
   blocked: blocked
   dependency: dependency
   adr: adr-required
 sync_cadence: weekly
-narrative_enabled: true   # Epic 1: let the agent draft this initiative's weekly PM narrative
+narrative_enabled: true
 pods:
-  - slug: pod1-example
-    label: pod1-example
-    name: Example Pod
+  - slug: appsec
+    label: pod-appsec
+    name: AppSec
+  - slug: cloudsec
+    label: pod-cloudsec
+    name: CloudSec

@@ -6,6 +6,7 @@ Architectural decisions affecting this initiative. Each entry corresponds to an 
 |-----|-------|------|--------|------|
 | ADR-001 | Adopt YAML config as single source of truth | 2026-06-18 | Accepted | — |
 | ADR-002 | Enable PM Narrative Autopilot through initiative configuration | 2026-12-16 | Proposed | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
+| ADR-003 | Use Security Automation as the pilot source | 2026-12-22 | Accepted | [PR #1](https://github.com/GunpreetSabharwall/Program-Hub-AI/pull/1) |
 
 ---
 
@@ -65,3 +66,24 @@ The implementation follows these principles.
 - Narrative changes retain a reviewable GitHub audit trail.
 - Automated drafting depends on successful upstream workflows and valid source repository configuration.
 - Manual reporting remains available when AI generation is unavailable.
+
+---
+
+## ADR-003: Use Security Automation as the pilot source
+
+**Date:** 2026-12-22  
+**Status:** Accepted
+
+### Context
+
+GitHub returned HTTP 422 when five scheduled workflows queried the placeholder repository. The Friday changelog failed, so GitHub skipped the narrative draft.
+
+### Decision
+
+Use the public `GunpreetSabharwall/initiative-security-automation` repository for the pilot. Map AppSec and CloudSec to `pod-appsec` and `pod-cloudsec`, respectively. Keep weekly sync and narrative drafting enabled.
+
+### Consequences
+
+- Retain `example-initiative` temporarily so the existing workflow matrices and report paths continue to resolve.
+- Migrate the directory and matrix entries together before adding Security Automation under its permanent slug to avoid duplicate reporting.
+- Verify the five workflows separately. Passing PR checks alone does not establish that scheduled reporting works.
