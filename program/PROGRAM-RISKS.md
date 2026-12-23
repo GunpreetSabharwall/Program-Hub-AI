@@ -2,15 +2,15 @@
 
 # Program Risks
 
-**As of:** 2026-12-22
+**As of:** 2026-12-23
 
 ## Cross-Initiative Risk Table
 
 | Initiative | Risk ID | Title | Label | Days Open | Assignee | Date Flagged | Issue |
 |------------|---------|-------|-------|-----------|----------|--------------|-------|
-| Security Automation | R001 | Vendor access reviews | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#12 |
-| Security Automation | R002 | Network segmentation for plant OT | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#11 |
-| Security Automation | R003 | Pen test remediation tracker | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#10 |
+| Security Automation | R001 | Vendor access reviews | blocked | 56 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#12 |
+| Security Automation | R002 | Network segmentation for plant OT | blocked | 56 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#11 |
+| Security Automation | R003 | Pen test remediation tracker | blocked | 56 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#10 |
 
 ---
 *Rows are sorted by age (oldest first). Table is regenerated every Monday, Wednesday, and Friday.*
