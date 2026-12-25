@@ -4,9 +4,9 @@
 
 | Risk ID | Title | Label | Days Open | Assignee | Date Flagged | Issue |
 |---------|-------|-------|-----------|----------|--------------|-------|
-| R001 | Vendor access reviews | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#12 |
-| R002 | Network segmentation for plant OT | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#11 |
-| R003 | Pen test remediation tracker | blocked | 55 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#10 |
+| R001 | Vendor access reviews | blocked | 58 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#12 |
+| R002 | Network segmentation for plant OT | blocked | 58 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#11 |
+| R003 | Pen test remediation tracker | blocked | 58 | unassigned | 2026-10-28 | GunpreetSabharwall/initiative-security-automation#10 |
 
 ---
 *Rows are appended automatically when `blocked` or `dependency` labels are applied to issues in the source repository.*
