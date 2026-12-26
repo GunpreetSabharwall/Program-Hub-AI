@@ -4,6 +4,25 @@
 
 ---
 
+## Week of 2026-12-21
+
+<!-- PM: add narrative for this week here -->
+*No narrative added yet.*
+
+### Shipped
+
+Nothing shipped this week.
+
+### Open Blockers
+
+| Initiative | Title | Assignee |
+|------------|-------|----------|
+| Security Automation | Vendor access reviews | unassigned |
+| Security Automation | Network segmentation for plant OT | unassigned |
+| Security Automation | Pen test remediation tracker | unassigned |
+
+---
+
 ## Week of 2026-06-18
 
 <!-- PM: add narrative for this week here -->

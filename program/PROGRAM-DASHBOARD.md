@@ -2,17 +2,17 @@
 
 # Program Dashboard
 
-**As of:** 2026-06-25
+**As of:** 2026-12-22
 
 ## Initiative Health
 
 | Initiative | Owner | Week | Open Issues | Blockers | Health | Showcase Date |
 |------------|-------|------|-------------|----------|--------|---------------|
-| Example Initiative | @example-owner | 1 / 8 | 12 | 0 | 🟢 Green | 2026-08-13 |
+| Security Automation | @GunpreetSabharwall | 12 / 14 | 13 | 3 | 🔴 Red | 2027-01-11 |
 
 ## PM Attention Required
 
-None at this time.
+- **Security Automation**: 3 open blocker(s) — see [risk register](../initiatives/example-initiative/RISK-REGISTER.md)
 
 ---
 <!-- PM: add cross-initiative narrative here — preserved on regeneration -->
