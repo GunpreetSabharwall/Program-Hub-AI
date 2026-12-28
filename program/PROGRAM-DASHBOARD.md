@@ -2,13 +2,13 @@
 
 # Program Dashboard
 
-**As of:** 2026-12-22
+**As of:** 2026-12-28
 
 ## Initiative Health
 
 | Initiative | Owner | Week | Open Issues | Blockers | Health | Showcase Date |
 |------------|-------|------|-------------|----------|--------|---------------|
-| Security Automation | @GunpreetSabharwall | 12 / 14 | 13 | 3 | 🔴 Red | 2027-01-11 |
+| Security Automation | @GunpreetSabharwall | 13 / 14 | 13 | 3 | 🔴 Red | 2027-01-11 |
 
 ## PM Attention Required
 
