@@ -2,7 +2,7 @@
 
 # Standup — AppSec
 
-**Initiative:** Security Automation &nbsp;|&nbsp; **Pod:** AppSec &nbsp;|&nbsp; **As of:** 2026-12-29
+**Initiative:** Security Automation &nbsp;|&nbsp; **Pod:** AppSec &nbsp;|&nbsp; **As of:** 2026-12-30
 
 ## Done (closed in last 24h)
 
